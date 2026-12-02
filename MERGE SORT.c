@@ -16,7 +16,7 @@ printf("Enter the elements of second array: ");
 for (j = 0; j < n; j++) 
 { scanf("%d", &arr2[j]); } 
 
- 
+ i=0,j=0;
 while (i < m && j < n) 
 { if (arr1[i] < arr2[j]) 
 { arr3[k] = arr1[i]; 
